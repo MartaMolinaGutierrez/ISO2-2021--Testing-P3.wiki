@@ -130,6 +130,6 @@ Firstly we added the package-info.java file, indicating the authorship, info abo
 
 After this proccess, the results are:
 
-https://github.com/MartaMolinaGutierrez/ISO2-2021--Testing-P3/blob/54dc153f68d866020d066044a1aedfdc4067f7b8/Documentation/Imagen4.png
+![p4](https://github.com/MartaMolinaGutierrez/ISO2-2021--Testing-P3/blob/54dc153f68d866020d066044a1aedfdc4067f7b8/Documentation/Imagen4.png)
 
 We have seen that maintenance is not an automatically carried out task. There are many decisions that must be taken in a project already working, and as a team, we had to take those decisions, balancing the effort and cost those changes would carried out. Maintenance also brings a lot of improvement in a software project, and in this project can be seen. The better improvement suggested by the plugins in this project, are the documentation suggestions. They bring a lot of information for future versions of the software. 
