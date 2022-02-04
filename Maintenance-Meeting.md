@@ -54,7 +54,7 @@ After running the analysis of the plugins that we introduced in the pom, we obta
 
 As we can see, in the project we only found syntax errors, which in fact is good news, because those errors should imply little risk and little effort to be corrected, as it will be explained in later sections of this maintenance plan. The errors report can be seen in the following picture:
 
-
+![p3](https://github.com/MartaMolinaGutierrez/ISO2-2021--Testing-P3/blob/54dc153f68d866020d066044a1aedfdc4067f7b8/Documentation/Imagen3.png)
 
 ## 3. Exploratory analysis of changes
 
@@ -114,7 +114,7 @@ Secondly we decided to modify the LineLength errors. We all agreed they were not
 
 Thirdly we tried to change the coding errors. We decided that it was not benefit for us solving the MagicNumber error because we would have to reimplement somo code and the risk it can cost is minimun and was tested. Also we decided to not solve the HiddenField error for the same reason. We managed to solve the MultipleVariableDeclaration because it was a low cost change. We passed from 155 to 161 errors (increment because of javaDoc errors).
 
-In a fourth place, we checked if we could solve the HideUtilityClassConstructor, but it was a problem from the main class with no value and which will cost reimplementation cost of that class, so we decided to not solve it.
+In a fourth place, we checked if we could solve the HideUtilityClassConstructor, but it was a problem from the main class with no value and which will cost reimplementation cost of that class, so we decided to not solve it. We also figured out how to solve the VisibilityModifyier method, but as well as in other ocasions, the effort cost would be so high and would not be feasible.
 
 Next, we saw which were the errors for rageXp and they were just trailing white spaces at the end of somo lines, so we solved them and passed to 150 errors.
 
@@ -124,4 +124,12 @@ Finally we looked for the misc errors, we evaluated them and we decided that the
 
 These changes are so good for preventive maintenance. Although we made them lastly because they were not risky, they possibly are the most important ones. 
 
-Firstly we added the package-info.java file, indicating the authorship, info about the classes in the package and version. 
+Firstly we added the package-info.java file, indicating the authorship, info about the classes in the package and version. Lastly we added comments for each variable defining a class and for each method in a class.
+
+**8. Conclusions**
+
+After this proccess, the results are:
+
+https://github.com/MartaMolinaGutierrez/ISO2-2021--Testing-P3/blob/54dc153f68d866020d066044a1aedfdc4067f7b8/Documentation/Imagen4.png
+
+We have seen that maintenance is not an automatically carried out task. There are many decisions that must be taken in a project already working, and as a team, we had to take those decisions, balancing the effort and cost those changes would carried out. Maintenance also brings a lot of improvement in a software project, and in this project can be seen. The better improvement suggested by the plugins in this project, are the documentation suggestions. They bring a lot of information for future versions of the software. 
